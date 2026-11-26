@@ -1,0 +1,22 @@
+{"courses": [
+  {"code": "CS101", "title": "Discrete Structures", "sections": [
+    {"id": "CS101-A", "instructor": "Prof. Reyes", "room": "301", "meetings": [["Mon", "08:00", "09:30"], ["Wed", "08:00", "09:30"]]},
+    {"id": "CS101-B", "instructor": "Prof. Santos", "room": "302", "meetings": [["Tue", "10:00", "11:30"], ["Thu", "10:00", "11:30"]]}
+  ]},
+  {"code": "CS102", "title": "Data Structures", "sections": [
+    {"id": "CS102-A", "instructor": "Prof. Cruz", "room": "303", "meetings": [["Mon", "08:30", "10:00"], ["Wed", "08:30", "10:00"]]},
+    {"id": "CS102-B", "instructor": "Prof. Cruz", "room": "303", "meetings": [["Mon", "09:00", "10:30"]]}
+  ]},
+  {"code": "MATH101", "title": "Calculus 1", "sections": [
+    {"id": "MATH101-A", "instructor": "Prof. Lim", "room": "201", "meetings": [["Mon", "10:00", "11:30"], ["Wed", "10:00", "11:30"]]},
+    {"id": "MATH101-B", "instructor": "Prof. Lim", "room": "202", "meetings": [["Tue", "10:00", "11:30"], ["Thu", "10:00", "11:30"]]}
+  ]},
+  {"code": "ENG101", "title": "Purposive Communication", "sections": [
+    {"id": "ENG101-A", "instructor": "Prof. Garcia", "room": "105", "meetings": [["Fri", "08:00", "11:00"]]},
+    {"id": "ENG101-B", "instructor": "Prof. Garcia", "room": "105", "meetings": [["Tue", "11:30", "13:00"], ["Thu", "11:30", "13:00"]]}
+  ]},
+  {"code": "PHYS101", "title": "Physics 1", "sections": [
+    {"id": "PHYS101-A", "instructor": "Prof. Tan", "room": "204", "meetings": [["Mon", "09:00", "10:30"], ["Tue", "09:00", "10:30"]]},
+    {"id": "PHYS101-B", "instructor": "Prof. Tan", "room": "204", "meetings": [["Wed", "09:00", "10:30"], ["Thu", "09:00", "10:30"]]}
+  ]}
+]}

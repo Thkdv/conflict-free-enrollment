@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Web app (web/ has its own .gitignore for Next.js output)
+web/node_modules/
+web/.next/
+web/out/
+
+# local tooling
+.claude/

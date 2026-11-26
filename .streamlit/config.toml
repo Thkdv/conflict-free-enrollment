@@ -1,0 +1,6 @@
+[runner]
+# app.py calls plain functions on their own lines (matplotlib, setdefault); do not print their return values.
+magicEnabled = false
+
+[browser]
+gatherUsageStats = false
