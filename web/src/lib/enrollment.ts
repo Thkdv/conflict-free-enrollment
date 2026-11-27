@@ -1,12 +1,15 @@
 /** Catalogs, demo scenarios and the two student actions, shared by the UI. */
 import brokenData from "@/data/broken_offerings.json";
 import offeringsData from "@/data/offerings.json";
+import stemData from "@/data/stem_grade11.json";
 import { type Catalog, type Section, parseCatalog } from "@/engine/models";
 import { type ScheduleResult, SearchLimit, autoSchedule, checkManual, findBlockingSet } from "@/engine/solver";
 
 export const CATALOGS: Record<string, Catalog> = {
   "offerings.json": parseCatalog(offeringsData),
   "broken_offerings.json": parseCatalog(brokenData),
+  // A sample Grade 11 STEM load from the K to 12 strand; times, teachers and rooms are made up.
+  "stem_grade11.json": parseCatalog(stemData),
 };
 export const CATALOG_FILES = Object.keys(CATALOGS);
 
@@ -48,6 +51,10 @@ export const SCENARIOS: Scenario[] = [
     hint: "In this catalog CS102-B was moved to Mon 09:00–10:30, the same instructor and room as CS102-A." },
   { id: "5", label: "5 · Color the conflict graph", catalog: "offerings.json", courses: FOUR,
     preferred: {}, action: "auto", tab: "benchmark" },
+  { id: "6", label: "6 · STEM Grade 11 sample", catalog: "stem_grade11.json",
+    courses: ["ORALCOM", "KOMPAN", "GENMATH", "EARTHSCI", "PRECAL", "GENBIO1"], preferred: {}, action: "auto",
+    tab: "timetable",
+    hint: "A sample Grade 11 STEM load from the K to 12 strand. The subjects are real; the times, teachers and rooms are made up for the demo." },
 ];
 
 export type Result =

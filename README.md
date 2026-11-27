@@ -48,6 +48,11 @@ Pick one from **Demo scenario** in the app. Each runs in one click.
 | 3 | Auto-schedule CS101, PHYS101, ENG101 | Impossible · 6 tried, 3 backtracks · blocking set CS101, PHYS101 = K(2, 2) |
 | 4 | Validate on the broken catalog | Instructor and room integrity FAIL on CS102-A & CS102-B |
 | 5 | Color scenario 1's graph | Greedy 3 · Welsh-Powell 2 · χ(G) = 2 |
+| 6 | STEM Grade 11 sample: auto-schedule six senior high school subjects | GENBIO1-A, GENMATH-A, EARTHSCI-B, KOMPAN-A, ORALCOM-B, PRECAL-A · 8 tried, 0 backtracks |
+
+Scenario 6 uses `stem_grade11.json`, a sample Grade 11 STEM load from the K to 12 strand. The
+subjects are real; the times, teachers and rooms are made up for the demo. It shows where the
+project is headed: digital, conflict-free enrollment for public senior high schools.
 
 ## Deployment
 

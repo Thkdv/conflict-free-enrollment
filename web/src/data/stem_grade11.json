@@ -1,0 +1,26 @@
+{"courses": [
+  {"code": "ORALCOM", "title": "Oral Communication in Context", "sections": [
+    {"id": "ORALCOM-A", "instructor": "Ms. Garcia", "room": "103", "meetings": [["Mon", "10:00", "11:30"], ["Wed", "10:00", "11:30"]]},
+    {"id": "ORALCOM-B", "instructor": "Ms. Garcia", "room": "103", "meetings": [["Tue", "10:00", "11:30"], ["Thu", "10:00", "11:30"]]}
+  ]},
+  {"code": "KOMPAN", "title": "Komunikasyon at Pananaliksik sa Wika at Kulturang Pilipino", "sections": [
+    {"id": "KOMPAN-A", "instructor": "Mr. Bautista", "room": "104", "meetings": [["Mon", "10:30", "12:00"], ["Wed", "10:30", "12:00"]]},
+    {"id": "KOMPAN-B", "instructor": "Mr. Bautista", "room": "104", "meetings": [["Fri", "13:00", "16:00"]]}
+  ]},
+  {"code": "GENMATH", "title": "General Mathematics", "sections": [
+    {"id": "GENMATH-A", "instructor": "Ms. Santos", "room": "101", "meetings": [["Mon", "07:30", "08:30"], ["Wed", "07:30", "08:30"], ["Fri", "07:30", "08:30"]]},
+    {"id": "GENMATH-B", "instructor": "Ms. Santos", "room": "101", "meetings": [["Tue", "13:00", "14:30"], ["Thu", "13:00", "14:30"]]}
+  ]},
+  {"code": "EARTHSCI", "title": "Earth Science", "sections": [
+    {"id": "EARTHSCI-A", "instructor": "Ms. Cruz", "room": "201", "meetings": [["Tue", "07:30", "09:00"], ["Thu", "07:30", "09:00"]]},
+    {"id": "EARTHSCI-B", "instructor": "Ms. Cruz", "room": "201", "meetings": [["Mon", "13:00", "14:30"], ["Wed", "13:00", "14:30"]]}
+  ]},
+  {"code": "PRECAL", "title": "Pre-Calculus", "sections": [
+    {"id": "PRECAL-A", "instructor": "Mr. Reyes", "room": "102", "meetings": [["Mon", "08:30", "09:30"], ["Wed", "08:30", "09:30"], ["Fri", "08:30", "09:30"]]},
+    {"id": "PRECAL-B", "instructor": "Mr. Reyes", "room": "102", "meetings": [["Mon", "07:30", "08:30"], ["Wed", "07:30", "08:30"], ["Fri", "07:30", "08:30"]]}
+  ]},
+  {"code": "GENBIO1", "title": "General Biology 1", "sections": [
+    {"id": "GENBIO1-A", "instructor": "Mr. Lim", "room": "202", "meetings": [["Tue", "08:00", "09:30"], ["Thu", "08:00", "09:30"]]},
+    {"id": "GENBIO1-B", "instructor": "Mr. Lim", "room": "202", "meetings": [["Tue", "13:00", "14:30"], ["Thu", "13:00", "14:30"]]}
+  ]}
+]}
